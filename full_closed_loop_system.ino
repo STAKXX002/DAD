@@ -153,16 +153,16 @@ STATE MACHINE  (per axis)
 /* ─────────────────────────────────────────────────────────
    SOFT TRAVEL LIMITS  (mm from home — converted to steps)
    ───────────────────────────────────────────────────────── */
-#define Z_MIN_MM  -100.0f
-#define Z_MAX_MM   100.0f
-#define X_MIN_MM   -75.0f
-#define X_MAX_MM    75.0f
+#define Z_MIN_MM   -50.0f
+#define Z_MAX_MM    50.0f
+#define X_MIN_MM   -50.0f
+#define X_MAX_MM    50.0f
 
 // Precomputed step limits
-static const long Z_MIN = (long)(Z_MIN_MM * STEPS_PER_MM);  // -80000
-static const long Z_MAX = (long)(Z_MAX_MM * STEPS_PER_MM);  //  80000
-static const long X_MIN = (long)(X_MIN_MM * STEPS_PER_MM);  // -60000
-static const long X_MAX = (long)(X_MAX_MM * STEPS_PER_MM);  //  60000
+static const long Z_MIN = (long)(Z_MIN_MM * STEPS_PER_MM);  // -10000
+static const long Z_MAX = (long)(Z_MAX_MM * STEPS_PER_MM);  //  10000
+static const long X_MIN = (long)(X_MIN_MM * STEPS_PER_MM);  // -10000
+static const long X_MAX = (long)(X_MAX_MM * STEPS_PER_MM);  //  10000
 
 /* ─────────────────────────────────────────────────────────
    STEPPER + ENCODER OBJECTS
